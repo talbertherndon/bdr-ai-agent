@@ -1,0 +1,69 @@
+{
+  "success": true,
+  "message": "",
+  "data": {
+    "id": "4235024696",
+    "state": "CLOSED",
+    "title": "Full Stack Engineer",
+    "description": "This Isn't a Role at Cook'd — It's a way to apply to all the companies we're partnered with.\nWe are partnered with a bunch of companies that are searching for AI, Full Stack, and Founding Engineers, and we're looking for candidate that can just ship!\nWhat You'll Be DoingWhile each company is different, most roles share a few core themes:Building and scaling backend systems, APIs, and data pipelinesIntegrate AI models into productionDesigning and shipping product features with a small, fast-moving teamContributing across the stack, especially in Python, Node.js/TypeScript, and ReactWriting clean, maintainable code in a modern cloud-native environment (Docker, Kubernetes, AWS/GCP)\nYou Should Only Apply IfYou have solid software engineering fundamentalsYou enjoy being hands-on across the stackYou're able to learn new technologies quicklyYou thrive in a fast-paced startup environmentYou're excited about the intersection of software and AI You're open to full-time, in-person roles in NYC\nYou Should NOT Apply If You prefer highly specialized roles with narrowly defined responsibilitiesYou're uncomfortable with the ambiguity and rapid changes of an early-stage startup\nWhat We’re Looking ForFor Solid engineering fundamentals and a builder’s mindsetExperience working with APIs, databases, and distributed systemsCuriosity and initiative — you like figuring things outAbility to ship clean code quickly without constant oversightEagerness to learn and grow in a fast-changing AI ecosystem",
+    "url": "https://www.linkedin.com/jobs/view/4235024696/",
+    "applyMethod": {
+      "companyApplyUrl": "https://cook-d.cookd.dev/jobs/cookd-swe-full-stack",
+      "easyApplyUrl": ""
+    },
+    "company": {
+      "id": 105533336,
+      "name": "Cook'd",
+      "universalName": "cookd-dev",
+      "description": "At Cook'd, we believe that building exceptional engineering teams requires a tailored approach unique to your company. As a software recruiting firm created by ran by staff engineers, we help companies source, vett, and hire top-tier technical talent.\n\nOur Recipe for Success\nWe use advanced software to uncover the needle in the haystack, identifying top candidates with precision. From there, our human expertise bridges the gap, crafting a branded hiring experience, developing custom evaluations, and tailoring code tests to ensure the perfect fit for your team.\n\nLet's Build the Team You’ve Dreamed About\nIf you’re ready to find the right fit for your engineering team, apply to work with us.",
+      "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQGSAZmrxhlzcA/company-logo_200_200/company-logo_200_200/0/1730915764621/cookd_dev_logo?e=1753920000&v=beta&t=70N0J_dnHSQcGnmEDqPXD7VbpPZh2fLqVfolI87udZo",
+      "url": "https://www.linkedin.com/company/cookd-dev",
+      "followerCount": 1070,
+      "staffCount": 3,
+      "staffCountRange": {
+        "start": 2,
+        "end": 10
+      },
+      "industries": [
+        "Staffing and Recruiting"
+      ],
+      "headquarter": {
+        "geographicArea": "NY",
+        "country": "US",
+        "city": "Manhattan"
+      }
+    },
+    "contentLanguage": {
+      "code": "EN",
+      "name": "English"
+    },
+    "location": "United States",
+    "type": "Full-time",
+    "views": 2306,
+    "closed": true,
+    "workRemoteAllowed": true,
+    "workPlace": "Remote",
+    "expireAt": 1750790464000,
+    "formattedJobFunctions": [
+      "Engineering"
+    ],
+    "jobFunctions": [
+      "ENG"
+    ],
+    "industries": [
+      3242,
+      4,
+      1594
+    ],
+    "formattedIndustries": [
+      "Engineering Services",
+      "Software Development",
+      "Technology, Information and Media"
+    ],
+    "formattedExperienceLevel": "Mid-Senior level",
+    "listedAt": 1748198465000,
+    "listedAtDate": "2025-05-25 18:41:05 +0000 UTC",
+    "originalListedAt": 1748198465000,
+    "originalListedDate": "2025-05-25 18:41:05 +0000 UTC"
+  }
+}

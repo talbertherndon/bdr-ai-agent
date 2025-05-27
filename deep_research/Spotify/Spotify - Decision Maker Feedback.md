@@ -1,0 +1,5 @@
+1. The parts of the message that resonate most are the vendor's understanding of our company size and scale, as well as their solution's focus on automating the background check process and ensuring compliance. The mention of reducing time-to-hire and legal risks also caught my attention.
+
+2. My main concern is that the message doesn't address our strategic priorities. For instance, we're a global company, so how does Checkr handle background checks and compliance in different countries? Additionally, we're committed to diversity, equity, and inclusion (DEI), so how does Checkr ensure fair and unbiased background checks?
+
+3. To make the message more compelling, the vendor could include specific examples or case studies of similar-sized companies they've worked with and the results they've achieved. They could also address how their solution aligns with our DEI goals and supports remote hiring, as these are important aspects of our hiring strategy. I would also appreciate a deeper understanding of how their product integrates with our current HR systems to ensure a seamless process.

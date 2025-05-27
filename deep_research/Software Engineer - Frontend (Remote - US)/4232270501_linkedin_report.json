@@ -1,0 +1,66 @@
+{
+  "success": true,
+  "message": "",
+  "data": {
+    "id": "4232270501",
+    "state": "LISTED",
+    "title": "Software Engineer - Frontend (Remote - US)",
+    "description": "About Jobgether:\n\nJobgether is a Talent Matching Platform that partners with companies worldwide to efficiently connect top talent with the right opportunities through AI-driven job matching.\n\nOne of our companies is currently looking for a Senior Software Engineer - Frontend in the United States.\n\nThis role calls for a skilled and experienced frontend engineer who excels at turning complex business requirements into sleek, responsive, and user-friendly interfaces. You'll work alongside cross-functional teams including backend developers, UX designers, and senior stakeholders to create seamless digital experiences. As a key contributor to large-scale enterprise applications, you'll be responsible for architectural decisions, performance optimization, and mentoring junior developers. If you're someone who thrives in a fast-paced environment and has a passion for modern web technologies, this opportunity is for you.\n\nAccountabilities:\n\nDesign, develop, and maintain responsive frontend applications aligned with performance, scalability, and security goalsTranslate technical and business requirements into elegant and functional web componentsCollaborate with UX designers and backend engineers to ensure consistent and intuitive user experiencesIdentify and resolve UI bugs, performance issues, and compatibility problems across devices and browsersContribute to frontend architecture for SaaS applications in cloud environments (preferably AWS)Drive innovation through prototyping, proof of concepts, and continuous optimizationParticipate in and improve CI/CD pipelines and automated testing practicesMentor junior developers and onboard new team members\n\n\nRequirements\n\nBachelor's or Master's degree in Computer Science, Engineering, or related field8+ years of professional software development experience5+ years working on large-scale enterprise applications, including experience with version control, automated testing, and build toolsDeep expertise in JavaScript, TypeScript, Vue.js, HTML5, and CSS3Experience building SaaS frontends with accessibility standards (WCAG compliance)Familiarity with CI/CD best practices and cloud deployment (AWS preferred)Experience using AI tools in the development lifecycle (e.g., GitHub Copilot, JetBrains AI Assistant)Strong understanding of software design patterns and frontend architecture\n\n\nPreferred:\n\nExperience with Java and Struts2 frameworksKnowledge of backend integration and full-stack collaboration\n\n\nBenefits\n\nCompetitive salary based on experienceFully remote work with flexible schedulingQuarterly wellness days and floating holidaysSupportive work environment that prioritizes inclusion and work/life balanceOpportunities for continuous learning and career growthActive Employee Resource Groups and a strong commitment to DEIAccess to modern development tools, frameworks, and AI-powered solutionsCulture of recognition and innovation across global teams\n\n\nJobgether Hiring Process Disclaimer\n\nThis job is posted on behalf of one of our partner companies. If you choose to apply, your application will go through our AI-powered 3-step screening process, where we automatically select the 5 best candidates.\n\nOur AI thoroughly analyzes every line of your CV and LinkedIn profile to assess your fit for the role, evaluating each experience in detail. When needed, our team may also conduct a manual review to ensure only the most relevant candidates are considered.\n\nOur process is fair, unbiased, and based solely on qualifications and relevance to the job. Only the best-matching candidates will be selected for the next round.\n\nIf you are among the top 5 candidates, you will be notified within 7 days.\n\nIf you do not receive feedback after 7 days, it means you were not selected. However, if you wish, we may consider your profile for other similar opportunities that better match your experience.\n\nThank you for your interest!\n\n",
+    "url": "https://www.linkedin.com/jobs/view/4232270501/",
+    "applyMethod": {
+      "companyApplyUrl": "https://apply.workable.com/j/CA54C518C2?src=LinkedIn&utm_source=linkedin.com&src=LinkedIn&src=LinkedIn&utm_source=linkedin.com&gh_src=i5qg2y1&utm_source=linkedin.com",
+      "easyApplyUrl": "https://www.linkedin.com/job-apply/4232270501"
+    },
+    "company": {
+      "id": 27130504,
+      "name": "Jobgether",
+      "universalName": "jobgether",
+      "description": "The hiring process is broken. Candidates waste time applying for jobs that don’t match, and companies get buried in irrelevant applications.\n\nAt Jobgether, we’re changing the game. Our AI-powered platform connects top talent with the right opportunities—fast. Instead of receiving hundreds of random applications, companies get introduced to the top 5–10 candidates who truly fit the role.\n\nOur technology understands more than just keywords—it interprets skills, experience, and intent to create meaningful connections.\n\nWe eliminate the noise, automate the manual work, and let people focus on what really matters: hiring smarter and finding the perfect job, no matter where you are.\n",
+      "logo": "https://media.licdn.com/dms/image/v2/C4D0BAQEFATQCdWa6tg/company-logo_200_200/company-logo_200_200/0/1635587710644/jobgether_logo?e=1753920000&v=beta&t=InqyNSjIqCiVUBjv1FFH48yKrziN-kuxSplpsNcXyNg",
+      "url": "https://www.linkedin.com/company/jobgether",
+      "followerCount": 624733,
+      "staffCount": 71,
+      "staffCountRange": {
+        "start": 11,
+        "end": 50
+      },
+      "industries": [
+        "Technology, Information and Internet"
+      ],
+      "headquarter": {
+        "country": "BE",
+        "city": "Brussels"
+      }
+    },
+    "contentLanguage": {
+      "code": "EN",
+      "name": "English"
+    },
+    "location": "United States",
+    "type": "Full-time",
+    "applies": 294,
+    "views": 1947,
+    "workRemoteAllowed": true,
+    "workPlace": "Remote",
+    "expireAt": 1763364009000,
+    "formattedJobFunctions": [
+      "Information Technology"
+    ],
+    "jobFunctions": [
+      "IT"
+    ],
+    "industries": [
+      100,
+      67
+    ],
+    "formattedIndustries": [
+      "Non-profit Organizations",
+      "Primary and Secondary Education"
+    ],
+    "formattedExperienceLevel": "Mid-Senior level",
+    "listedAt": 1747812049000,
+    "listedAtDate": "2025-05-21 07:20:49 +0000 UTC",
+    "originalListedAt": 1747812049000,
+    "originalListedDate": "2025-05-21 07:20:49 +0000 UTC"
+  }
+}

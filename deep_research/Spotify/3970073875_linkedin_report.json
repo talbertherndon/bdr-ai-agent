@@ -1,0 +1,67 @@
+{
+  "success": true,
+  "message": "",
+  "data": {
+    "id": "3970073875",
+    "state": "CLOSED",
+    "title": "Data Engineer, Data Processing",
+    "description": "The Data Processing product area enables Spotify to solve complex and critical data engineering problems by providing the infrastructure and tools for engineers to build planet-scale data pipelines. The teams that operate in this space are a group of versatile engineers that build the foundational data processing elements of that infrastructure. The products that we own are used by data practitioners across the company to create some of our most beloved consumer products such as Discover Weekly and Wrapped.\nWe are looking for a data engineer that shares our common interest in building, maintaining and expanding our data processing technology offering while ensuring their scalability meets Spotify’s ever growing data needs. You’ll collaborate with product, engineering and our internal customers to build the infrastructure that empowers teams to process data at scale that solves their critical business needs. Above all, your work will impact how the world experiences audio.\nWhat You'll Do\nEvolve and contribute to the overall batch and stream processing tools we offer.Collaborate with product owners, engineers and other squads to build features and drive improvements in the data processing ecosystem.Enable the data practitioner community by improving and evolving our data engineering ecosystem at Spotify through support, best-practices and standards.Help expand the data processing product and technology offering for Spotify to meet the dynamic and ever changing needs of our customers.\nWho You Are\nYou are passionate about batch and stream data processing technologies.You have solid programming skills and foundational data engineering knowledge.You know and care about sound engineering practices such as continuous delivery, defensive programming and automated testing.Quality is important to you and you know what it means to ship high-quality code.You’re interested in learning about and contributing to data processing frameworks such as Beam, DataFlow and Flink to understand and debug their internals.You love working in an environment where you constantly experiment and iterate quickly.You believe data is the most powerful tool for informed decision-making.\nWhere You'll Be\nWe are a distributed workforce enabling our band members to find a work mode that is best for themWhere in the world? For this role, it can be within the Americas region in which we have a work location and is within working hours.Working hours? We operate within the Eastern Standard Time zone for collaboration and ask that all team members be located in that time zone.Prefer an office to work from home instead? Not a problem! We have plenty of options for your working preferences. Find more information about our Work From Anywhere options here.\nThe United States base range for this position is $140,246 - $175,308 plus equity. The benefits available for this position include health insurance, six month paid parental leave, 401(k) retirement plan, monthly meal allowance, 23 paid days off, 13 paid flexible holidays, paid sick leave. These ranges may be modified in the future.\n#Data Engineer\n#Backend/Data Engineer - Data Processing\n#Platform\n#JobSite-Featured\n#JobSite-Remote-ESTAmericas\n#JobSite-Sub-Data",
+    "url": "https://www.linkedin.com/jobs/view/3970073875/",
+    "applyMethod": {
+      "companyApplyUrl": "https://jobs.lever.co/spotify/035e3689-5ef0-4424-82e1-4238d3f3b3f6?lever-source=LinkedInJobs",
+      "easyApplyUrl": ""
+    },
+    "company": {
+      "id": 207470,
+      "name": "Spotify",
+      "universalName": "spotify",
+      "description": "Our mission is to unlock the potential of human creativity—by giving a million creative artists the opportunity to live off their art and billions of fans the opportunity to enjoy and be inspired by it.\n \nSpotify transformed music listening forever when it launched in Sweden in 2008. Discover, manage and share over 70m tracks for free, or upgrade to Spotify Premium to access exclusive features including offline mode, improved sound quality, and an ad-free music listening experience. \n\nToday, Spotify is the most popular global audio streaming service with 365m users, including 165m subscribers across 178 markets. We are the largest driver of revenue to the music business today.",
+      "logo": "https://media.licdn.com/dms/image/v2/C560BAQFkDzx_7dqq3A/company-logo_200_200/company-logo_200_200/0/1631377935713?e=1753920000&v=beta&t=buiYEuQIL3QKwqHa7_ceuaGeQtfukMrIxThw1QEaQx4",
+      "url": "https://www.linkedin.com/company/spotify",
+      "followerCount": 4143164,
+      "staffCount": 16430,
+      "staffCountRange": {
+        "start": 5001,
+        "end": 10000
+      },
+      "industries": [
+        "Musicians"
+      ],
+      "headquarter": {
+        "geographicArea": "Stockholm County",
+        "country": "SE",
+        "city": "Stockholm",
+        "line1": "Regeringsgatan 19"
+      }
+    },
+    "contentLanguage": {
+      "code": "EN",
+      "name": "English"
+    },
+    "location": "United States",
+    "type": "Full-time",
+    "benefits": "401(k),Medical insurance",
+    "views": 8157,
+    "closed": true,
+    "workRemoteAllowed": true,
+    "workPlace": "Remote",
+    "expireAt": 1723054528000,
+    "formattedJobFunctions": [
+      "Information Technology"
+    ],
+    "jobFunctions": [
+      "IT"
+    ],
+    "industries": [
+      115
+    ],
+    "formattedIndustries": [
+      "Musicians"
+    ],
+    "formattedExperienceLevel": "Associate",
+    "listedAt": 1720462529000,
+    "listedAtDate": "2024-07-08 18:15:29 +0000 UTC",
+    "originalListedAt": 1720462529000,
+    "originalListedDate": "2024-07-08 18:15:29 +0000 UTC"
+  }
+}

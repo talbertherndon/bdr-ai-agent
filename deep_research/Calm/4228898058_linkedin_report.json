@@ -1,0 +1,75 @@
+{
+  "success": true,
+  "message": "",
+  "data": {
+    "id": "4228898058",
+    "state": "SUSPENDED",
+    "title": "Software Engineer, Web",
+    "description": "About Calm\n\nCalm is a leading consumer mental health company on a mission to support everyone on every step of their mental health journey. Known for its flagship consumer app—ranked #1 in its category with over 180 million downloads and availability in seven languages across 190 countries—Calm helps people sleep better, stress less, and live more mindfully through content and tools from experts and beloved celebrity voices. Building on this foundation, Calm has created a broader portfolio including evidence-based solutions like Calm Health, offered through employers, health plans and providers, designed to expand access to mental health and sleep support, boost benefits engagement, and drive positive health outcomes. Today, Calm supports more than 3,500 organizations and reaches over 17 million covered lives through Calm Health. Calm has been recognized as a TIME100 Most Influential Company and one of Fast Company’s Brands That Matter. Learn more at calm.com.\n\nWe are hiring remote workers for this role in the San Francisco Bay Area, Los Angeles, New York City, or Minneapolis areas. At this time, only candidates in these locations will be considered.\n\nWhat You’ll Do\n\nThe Software Engineer is a critical member of the Calm Engineering Team. In this role, you will be responsible for designing, developing, and maintaining the frontend systems that power our web applications. You will work closely with a team of engineers, designers, product managers, and customers to ensure that our products are reliable, performant, and secure. Specifically, you will:\n\nCollaborate with stakeholders to gather requirements, define project scope, and develop technical specificationsDesign, develop, and maintain frontend systems that are reliable, scalable, and secure for feature completenessLead development and implementation of complex frontend features and services, collaborating cross-functionally with client engineers to ensure smooth development and deployment processWrite high-quality, well-documented, and easily maintainable code that adheres to industry standard best practicesEnsure high test coverage for all code, including unit and integration testsImplement frontend features with instrumentation and monitoring to detect system errors and performance issuesStay up-to-date on the latest frontend technologies and trendsDevelop, mentor and train software engineers\n\nWho You Are\n\nExperience with the following languages/technologies/frameworks (or equivalents):Javascript/TypescriptReact / NextJSAmplitude DataDogGithubCypressMaterial UIDockerAWS / GCPRelational DBs / SQLExperience with REST API-based microservices designExperience building responsive web apps with accessibility guidelines Proficiency in writing unit and integration tests in a CI/CD environmentProven experience working effectively in a fast-paced, agile environment as part of a collaborative teamWillingness and enthusiasm to learn new technologies and tackle challenging problemsExperience providing accurate high-level estimates based on complexity and consistently delivering on time and with qualityConsistently deliver on commitments through disciplined estimates and task breakdownsExcellent communication skills, with the ability to convey technical solutions to both technical and non-technical stakeholdersProvide high-quality code reviews centered on code quality and mentoringAbility to partner with leads across products to leverage institutional knowledge to solve complex problemsAbility to work independently and as part of a teamAbility to meet deadlines and work under pressure\n\nNice to Haves\n\nPast experience building web apps in highly controlled industries, i.e., healthcare\n\nMinimum Requirements\n\nThis role typically requires 3+ years of related experience\n\nCalm uses a geographic pay model that determines salaries based on the location where an employee lives. For this position, the base pay range across Calm’s pay tiers is as follows: $147,000 - $225,000. The base pay range represents the low and high end of Calm’s salary range for this position. Not all candidates will be eligible for the upper end of the salary range. Exact salary will ultimately depend on multiple factors, which include the successful candidate's geographic location, skills, experience and other qualifications. Calm uses employee zip code to determine which pay range applies. This role is also eligible for equity + comprehensive benefits + 401k + flexible time off.\n\nPlease note that Calm may leverage artificial intelligence technology in the application review process.\n\nCalm is committed to providing reasonable accommodations for qualified individuals with disabilities, including disabled veterans. If you require a reasonable accommodation to complete any part of the application or interview process, please contact Calm’s Recruiting team at recruitingaccommodations@calm.com. All accommodation requests will be handled confidentially and assessed on a case-by-case basis.\n\nWe believe that mental health is health, and every person should be considered in the discussion. That’s why we’re proud to be an equal opportunity workplace, committed to providing equal employment opportunities to all applicants and employees regardless of race, color, religion, national origin, age, sex, marital status, ancestry, physical or mental disability, medical condition, genetic information, military or veteran status, gender identity or expression, sexual orientation, or any other characteristic protected by applicable federal, state or local law.\n\nCalm is deeply committed to diversity, equity and inclusion. We strive to create a mindful and respectful environment where everyone can bring their authentic self to work, and experience a culture that is free of harassment, racism, and discrimination.\n\nEmployment offers are contingent upon the successful completion of a background check. Roles which require access to certain types of information may also require the successful completion of a drug screening.\n\nFOR US BASED POSITIONS: Calm participates in e-verify. E-verify provides the federal government with your Form I-9 information to confirm that you are authorized to work in the U.S.\n\nRight to WorkE-Verify Participation",
+    "url": "https://www.linkedin.com/jobs/view/4228898058/",
+    "applyMethod": {
+      "companyApplyUrl": "https://job-boards.greenhouse.io/calm/jobs/7950568002?gh_src=b4f5067c2us",
+      "easyApplyUrl": ""
+    },
+    "company": {
+      "id": 3832633,
+      "name": "Calm",
+      "universalName": "calm-com",
+      "description": "Calm is the leading mental wellness brand with the #1 App for Sleep, Meditation and Relaxation™, designed to help you manage stress, sleep better and live a happier, healthier life. With hundreds of hours of original audio content available in seven languages, Calm supports users in more than 190 countries. Apple’s 2017 iPhone App of the Year and one of Fast Company’s Most Innovative Companies of 2020, Calm boasts over 100 million downloads to date, with more than 4 million paying members.  \n\nAs a corporate solution, the much-loved consumer app offers a 360-approach to mental fitness and resilience as an employee benefit, with Calm for Business.\n\nCalm was co-founded by Alex Tew (Million Dollar Homepage) and Michael Acton Smith (Mind Candy, Moshi Monsters, Firebox).",
+      "logo": "https://media.licdn.com/dms/image/v2/C560BAQEnogpaklYVvw/company-logo_200_200/company-logo_200_200/0/1634591256190/calm_com_logo?e=1753920000&v=beta&t=y7YIqpXhc6Wn7mLhIsjeiGYeP9_scDgtxv20b09XJqE",
+      "url": "https://www.linkedin.com/company/calm-com",
+      "followerCount": 377953,
+      "staffCount": 756,
+      "staffCountRange": {
+        "start": 201,
+        "end": 500
+      },
+      "specialities": [
+        "Meditation & Relaxation",
+        "Sleep",
+        "Health & Wellness",
+        "Mindfullness"
+      ],
+      "industries": [
+        "Mental Health Care"
+      ],
+      "headquarter": {
+        "geographicArea": "California",
+        "country": "US",
+        "city": "San Francisco",
+        "postalCode": "94108",
+        "line2": "3rd Floor",
+        "line1": "77 Geary St"
+      }
+    },
+    "contentLanguage": {
+      "code": "EN",
+      "name": "English"
+    },
+    "location": "San Francisco, CA",
+    "type": "Full-time",
+    "benefits": "401(k)",
+    "applies": 189,
+    "views": 690,
+    "expireAt": 1749718807000,
+    "formattedJobFunctions": [
+      "Engineering",
+      "Information Technology"
+    ],
+    "jobFunctions": [
+      "ENG",
+      "IT"
+    ],
+    "industries": [
+      139
+    ],
+    "formattedIndustries": [
+      "Mental Health Care"
+    ],
+    "formattedExperienceLevel": "Entry level",
+    "listedAt": 1747126807000,
+    "listedAtDate": "2025-05-13 09:00:07 +0000 UTC",
+    "originalListedAt": 1747120179000,
+    "originalListedDate": "2025-05-13 07:09:39 +0000 UTC"
+  }
+}

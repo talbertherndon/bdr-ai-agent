@@ -1,0 +1,5 @@
+1. The parts of the message that resonate most are the understanding of our business model and the mention of AI-powered background checks and identity verification. These are important aspects for us as we are a tech-forward company and we aim to ensure the quality of the candidates we connect with companies.
+
+2. However, my main concern would be the integration of Checkr's solutions with our current system. While the message mentions that it can easily integrate with our existing HR tools, it doesn't give specific examples of which tools it integrates with. We use a specific set of tools and we need to make sure that Checkr's solutions are compatible with them.
+
+3. To make the message more compelling, it would be helpful if Checkr could provide some success stories or case studies of similar companies they've worked with. This would give us a better idea of the results we could expect and how their services have improved the hiring process for other companies. Additionally, more detailed information on how Checkr's solutions can help us with our strategic priorities like scaling, remote teams, DEI, or reducing legal risk would be beneficial.
