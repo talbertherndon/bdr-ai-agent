@@ -1,5 +1,8 @@
 ## Outbound BDR AI Agent Pipeline
 
+### Video Demo Here:
+https://www.loom.com/share/d224b4b9e93b423c84ca6d48e322b0bc
+
 This pipeline represents an automated, AI-driven outbound sales system designed to enhance BDR workflows by combining intelligent research, personalization, real-time intent signals, and performance optimization. It streamlines prospecting, outreach, and engagement—closing the loop with sales team handoff when interest is shown.
 
 ---
@@ -101,3 +104,68 @@ Key limitations include:
 
 ---
 
+
+## Implementation
+
+In this demo Replit app, I orchestrated the entire pipeline using **Google Sheets** as a lightweight database and **Google Apps Script** as a Pub/Sub-style trigger mechanism.
+
+### Google Apps Script: Job Posting Email Listener
+
+The script below listens for new job alert emails (e.g., from LinkedIn, Indeed, etc.) sent to `exmaple@gmail.com, parses relevant content, and appends it to the `JobAlerts` sheet inside a Google Spreadsheet. This acts as the primary intent signal to kick off the research and outreach workflow.
+
+```javascript
+function checkJobEmails() {
+  var spreadsheetId = "";
+  var sheetName = "JobAlerts";
+  var ss = SpreadsheetApp.openById(spreadsheetId);
+  var sheet = ss.getSheetByName(sheetName);
+
+  if (!sheet) {
+    sheet = ss.insertSheet(sheetName);
+    sheet.appendRow(["Date", "Subject", "From", "To", "Body"]);
+  }
+
+  var threads = GmailApp.search('from:example@gmail.com newer_than:1d is:unread');
+
+  if (threads.length > 0) {
+    for (var i = 0; i < 1; i++) {
+      var messages = threads[i].getMessages();
+      for (var j = 0; j < messages.length; j++) {
+        var message = messages[j];
+        var body = message.getPlainBody();
+        if (!body || body.trim() === "") {
+          body = stripHtml(message.getBody());
+        }
+
+        var date = message.getDate();
+        var subject = message.getSubject();
+        var from = message.getFrom();
+        var to = message.getTo();
+        sheet.appendRow([date, subject, from, to, body]);
+        message.markRead();
+      }
+    }
+  }
+}
+
+function stripHtml(html) {
+  return html
+    .replace(/<br\s*\/?>/gi, '\n')
+    .replace(/<[^>]*>/g, '')
+    .replace(/&nbsp;/g, ' ')
+    .replace(/&amp;/g, '&')
+    .trim();
+}
+```
+
+### Trigger & Flow
+
+Once new job postings are saved to Google Sheets, this triggers the following flow:
+
+Deep Research & Outbound Analyzer – Evaluates company fit and prepares messaging.
+
+Real-Time Intent Signal – Uses the job post as a trigger for personalized outreach.
+
+Outbound Delivery – Sends relevant emails and newsletters using pre-crafted templates and marketing content.
+
+Sales Handoff – When engagement is detected or a meeting is booked, a report is automatically sent to the sales team.
