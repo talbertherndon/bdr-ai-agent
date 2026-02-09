@@ -1,4 +1,4 @@
-testing
+testing2
 ## Outbound BDR AI Agent Pipeline
 
 This pipeline represents an automated, AI-driven outbound sales system designed to enhance BDR workflows by combining intelligent research, personalization, real-time intent signals, and performance optimization. It streamlines prospecting, outreach, and engagement—closing the loop with sales team handoff when interest is shown.
